@@ -1,0 +1,65 @@
+@font-face{
+    font-family: "digital";
+    src : url("./font/Ozone-xRRO.ttf");
+}
+
+body {
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px;
+    border: 2px solid #1B244A;
+    width: 575px;
+    height: 385px;
+    margin: 50px auto 0px auto;
+    background-color: #1B244A;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px #080001;
+
+}
+
+h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    width: 149px;
+    font-size: 40px;
+    margin: 0px auto 20px auto;
+}
+
+.scoreboard{
+    border: 1px solid #080001;
+    background-color: #080001;
+    color: #F94F6D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 90px;
+    width: 155px;
+    height: 120px;
+    margin: 0px auto 0 auto;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px #080001;
+    font-family: "digital", monospace;
+}
+
+button{
+    width: 50px;
+    height: 45px;
+    border: 2px solid #9AABD8;
+    background-color: #1B244A;
+    color: #9AABD8;
+    border-radius: 6px;
+    margin: 20px auto 0 auto;
+    font-family: "digital", monospace;
+}
+
+button:hover{
+    background-color: #9AABD8;
+    color: #1B244A;
+    cursor: pointer;
+}
